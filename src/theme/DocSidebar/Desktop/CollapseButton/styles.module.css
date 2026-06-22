@@ -1,0 +1,9 @@
+.collapseSidebarButton {
+  display: none;
+}
+
+.collapseSidebarButtonIcon {
+  width: 18px;
+  height: 18px;
+  stroke-width: 0;
+}

@@ -1,0 +1,8 @@
+{
+  "label": "Trợ lý AI",
+  "position": 5,
+  "link": {
+    "type": "generated-index",
+    "description": "Hướng dẫn sử dụng hỏi đáp với văn bản pháp luật thông quan chatbot."
+  }
+}

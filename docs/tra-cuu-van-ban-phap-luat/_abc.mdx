@@ -1,0 +1,276 @@
+---
+id: tra-cuu-van-ban-phap-luat
+title: Tra cứu Văn bản Pháp luật
+sidebar_position: 10
+tags: [tra-cuu, van-ban-phap-luat, tim-kiem, loc-van-ban, clegal]
+---
+
+# Tra cứu Văn bản Pháp luật
+
+> Hệ thống tra cứu văn bản pháp luật hàng đầu Việt Nam, với hơn 564.000 văn bản được cập nhật liên tục từ các cơ quan ban hành chính thức.
+
+---
+
+## Tổng quan
+
+Trang **Tra cứu Văn bản Pháp luật** (`/search`) là công cụ trung tâm giúp người dùng tìm kiếm, lọc và tra cứu toàn bộ hệ thống văn bản pháp quy của Việt Nam. Giao diện được thiết kế trực quan với ba khu vực chính:
+
+- **Thanh tìm kiếm và bộ lọc** – nằm ở giữa màn hình
+- **Danh sách kết quả** – hiển thị phía dưới thanh tìm kiếm
+- **Tra cứu nhanh (Sidebar phải)** – bộ lọc nhanh theo Lĩnh vực và Loại văn bản
+
+---
+
+## Điều hướng đến trang
+
+Từ thanh điều hướng bên trái, nhấn vào biểu tượng **Tìm kiếm** (🔍) để truy cập trang Tra cứu Văn bản Pháp luật.
+
+| Biểu tượng | Tên chức năng | Đường dẫn |
+|---|---|---|
+| 🔍 | Tìm kiếm | `/search` |
+| 🤖 | Trợ lý AI | `/chatbot` |
+| 📁 | Dự án | `/workspace` |
+| 📚 | Kho tài liệu | `/document-hub` |
+| 💼 | Dịch vụ & Gói | `/pricing` |
+
+---
+
+## Thanh tìm kiếm
+
+### Ô nhập từ khóa
+
+Ô nhập liệu chính nằm ở đầu trang, với placeholder *"Nhập nội dung điều khoản..."*. Người dùng có thể nhập:
+
+- Tiêu đề văn bản (ví dụ: "Nghị định xử phạt vi phạm hành chính")
+- Số hiệu văn bản (ví dụ: "204/2026/NĐ-CP")
+- Nội dung điều khoản cụ thể
+
+Nhấn nút **→** (mũi tên phải) hoặc nhấn phím `Enter` để thực hiện tìm kiếm.
+
+### Chế độ tìm kiếm
+
+Ba tab bên dưới ô nhập liệu cho phép chuyển đổi phạm vi tìm kiếm:
+
+| Tab | Mô tả |
+|---|---|
+| **Tiêu đề** | Tìm kiếm theo tiêu đề văn bản (mặc định) |
+| **Văn bản** | Tìm kiếm toàn văn nội dung văn bản |
+| **Điều khoản** | Tìm kiếm theo nội dung điều khoản cụ thể |
+
+:::tip Mẹo
+Sử dụng tab **Điều khoản** khi bạn cần tìm một quy định cụ thể mà không nhớ rõ tên văn bản chứa điều khoản đó.
+:::
+
+---
+
+## Tìm kiếm nâng cao
+
+Nhấn vào **Tìm kiếm nâng cao ▼** (góc phải phía trên danh sách kết quả) để mở rộng bộ lọc chi tiết. Nhấn **Thu gọn ▲** để ẩn bộ lọc.
+
+### Bộ lọc nhanh theo chủ đề
+
+Hai checkbox đặc biệt ở đầu khu vực tìm kiếm nâng cao:
+
+| Tùy chọn | Mô tả |
+|---|---|
+| ☐ Bộ máy hành chính sau sáp nhập | Lọc văn bản liên quan đến tổ chức bộ máy sau sáp nhập hành chính |
+| ☐ Chính quyền địa phương sau sáp nhập | Lọc văn bản liên quan đến chính quyền địa phương sau sáp nhập |
+
+### Các bộ lọc chi tiết
+
+Khu vực tìm kiếm nâng cao cung cấp **8 bộ lọc** dạng dropdown và date-picker:
+
+| Bộ lọc | Mô tả | Mặc định |
+|---|---|---|
+| **Thể loại văn bản** | Lọc theo thể loại (Luật, Nghị định, Thông tư...) | Tất cả |
+| **Loại văn bản** | Lọc theo phân loại văn bản | Tất cả |
+| **Cơ quan ban hành** | Lọc theo cơ quan/tổ chức ban hành | Tất cả |
+| **Cơ quan quản lý** | Lọc theo cơ quan quản lý nhà nước | Tất cả |
+| **Tình trạng hiệu lực** | Lọc theo trạng thái: Còn hiệu lực, Chưa có hiệu lực, Hết hiệu lực... | Còn hiệu lực, Chưa có hiệu lực |
+| **Ngày ban hành** | Lọc theo khoảng ngày ban hành (date-picker) | Tất cả |
+| **Ngày có hiệu lực** | Lọc theo khoảng ngày có hiệu lực (date-picker) | Tất cả |
+| **Số lượng hiển thị** | Chọn số lượng kết quả mỗi trang: 50, 100, 250 | 250 kết quả |
+
+:::note Lưu ý
+Nhấn **🗑 Xóa dữ liệu** (góc phải khu vực lọc nâng cao) để đặt lại toàn bộ bộ lọc về mặc định.
+:::
+
+---
+
+## Bộ lọc đang áp dụng (Active Filters)
+
+Phía dưới khu vực tìm kiếm nâng cao, hệ thống hiển thị các bộ lọc đang được kích hoạt dưới dạng **thẻ tag** màu xám. 
+Ví dụ: Hiệu lực: Còn hiệu lực, Chưa có hiệu lực và +1 mục khác  ✕
+
+- Nhấn **✕** trên từng thẻ tag để bỏ bộ lọc đó.
+- Nhấn **Xóa tất cả** (màu đỏ) để xóa toàn bộ bộ lọc cùng lúc.
+
+---
+
+## Kết quả tìm kiếm
+
+### Thông tin tổng quan kết quả
+
+Dòng thống kê trên danh sách kết quả hiển thị: Tìm thấy [X] văn bản được ban hành gần đây (30 ngày)
+
+### Chế độ hiển thị kết quả
+
+Người dùng có thể chuyển đổi giữa hai chế độ hiển thị:
+
+#### Dạng danh sách (List View)
+
+Mỗi văn bản được hiển thị với đầy đủ thông tin:
+
+- **Số thứ tự** (01, 02, 03...)
+- **Loại văn bản** (Quyết định, Nghị định, Thông tư, Hướng dẫn...) – hiển thị màu sắc theo loại
+- **Số hiệu văn bản** (ví dụ: 948/QĐ-UBND)
+- **Tiêu đề đầy đủ** của văn bản (dạng liên kết, nhấn để xem chi tiết)
+- **Tóm tắt nội dung** (1–2 dòng)
+- **Badge MỚI** – đánh dấu văn bản mới ban hành
+- **Tình trạng hiệu lực** (Còn hiệu lực / Chưa có hiệu lực / Hết hiệu lực)
+- **Ngày ban hành** và **Ngày áp dụng**
+- **Nút Sao chép tiêu đề** 📋 – sao chép tiêu đề văn bản vào clipboard
+- **Nút Tải xuống** ⬇ – tải file văn bản
+
+**Màu sắc đường viền trái** thể hiện tình trạng hiệu lực:
+
+| Màu | Ý nghĩa |
+|---|---|
+| 🟢 Xanh lá | Còn hiệu lực |
+| 🟡 Vàng | Chưa có hiệu lực |
+| 🔴 Đỏ / Xám | Hết hiệu lực |
+
+#### Dạng bảng (Table View)
+
+Hiển thị kết quả theo dạng bảng với các cột:
+
+| Cột | Mô tả |
+|---|---|
+| *(Mở rộng)* | Nút `>` để xem nhanh nội dung tóm tắt |
+| **Loại văn bản** | Thể loại (Quyết định, Thông tư...) |
+| **Tiêu đề** | Tiêu đề rút gọn văn bản |
+| **Số hiệu** | Số hiệu văn bản |
+| **Cơ quan ban hành** | Tên cơ quan ban hành |
+| **Ngày ban hành** | Ngày ban hành (định dạng DD/MM/YYYY) |
+| **Ngày có hiệu lực** | Ngày văn bản có hiệu lực |
+| **Tình trạng** | Tình trạng hiệu lực rút gọn |
+
+### Sắp xếp kết quả
+
+Nhấn vào **Ngày có hiệu lực** (cạnh biểu tượng ⇅) để thay đổi tiêu chí sắp xếp. Nhấn biểu tượng **⬇** để đổi chiều sắp xếp (tăng dần / giảm dần).
+
+---
+
+## Đồ thị quan hệ
+
+Nhấn nút **Đồ thị** (góc phải kết quả tìm kiếm) để mở cửa sổ **Đồ thị quan hệ**, trực quan hóa mối liên hệ giữa các văn bản pháp luật.
+
+### Tính năng của Đồ thị quan hệ
+
+- **Lọc điều kiện** – Ẩn/hiện bảng lọc bên trái bằng nút thu gọn `[◄]`
+- **Chế độ xem** – Chọn một trong ba chế độ hiển thị node:
+
+| Chế độ | Mô tả |
+|---|---|
+| **Văn bản** | Mỗi node đại diện cho một văn bản pháp luật |
+| **Điều khoản** | Mỗi node đại diện cho một điều khoản |
+| **Văn bản & Điều khoản** | Hiển thị kết hợp cả văn bản lẫn điều khoản |
+
+- Các **node màu sắc** đại diện cho các nhóm văn bản/chủ đề khác nhau (xanh lam, xanh lá, cam, xanh ngọc).
+- **Tương tác**: Có thể kéo, thu phóng và nhấn vào node để xem chi tiết.
+- Nhấn **✕** góc trên phải để đóng cửa sổ đồ thị.
+
+:::info
+Đồ thị quan hệ đặc biệt hữu ích khi cần hiểu cách các văn bản tham chiếu, sửa đổi, bổ sung hoặc thay thế lẫn nhau.
+:::
+
+---
+
+## Tra cứu nhanh (Sidebar phải)
+
+Panel **Tra cứu nhanh** ở bên phải màn hình cung cấp bộ lọc tức thì không cần mở tìm kiếm nâng cao.
+
+### Lĩnh vực
+
+Danh sách checkbox phân loại theo lĩnh vực pháp lý, hiển thị số lượng văn bản trong ngoặc:
+
+- Bộ máy hành chính (129.904)
+- Thuế - Phí - Lệ Phí (45.088)
+- Thương mại (32.979)
+- Xuất nhập khẩu (32.902)
+- Tài chính nhà nước (32.199)
+- Bất động sản (28.950)
+- Doanh nghiệp (23.424)
+- Đầu tư (22.056)
+- *(và nhiều lĩnh vực khác – cuộn để xem thêm)*
+
+### Loại văn bản
+
+Danh sách checkbox phân loại theo hình thức văn bản:
+
+- Tất cả (564.895)
+- Hiến pháp (6)
+- Bộ luật (20)
+- Luật (686)
+- Pháp lệnh (322)
+- Nghị quyết (45.848)
+- Nghị quyết liên tịch (30)
+- Quyết định (271.294)
+- *(và nhiều loại khác – cuộn để xem thêm)*
+
+:::tip
+Kết hợp nhiều checkbox trong sidebar để thu hẹp kết quả tìm kiếm một cách nhanh chóng mà không cần mở tìm kiếm nâng cao.
+:::
+
+---
+
+## Nút "Văn bản pháp luật"
+
+Nút **Văn bản pháp luật** ở góc trên phải trang là shortcut dẫn đến trang danh mục toàn bộ văn bản pháp luật, phù hợp khi người dùng muốn duyệt văn bản theo danh mục thay vì tìm kiếm từ khóa.
+
+---
+
+## Luồng sử dụng tiêu biểu
+
+### Tìm kiếm cơ bản
+
+1. Truy cập trang **Tìm kiếm** từ thanh điều hướng trái.
+2. Nhập từ khóa vào ô tìm kiếm (ví dụ: *"xử phạt vi phạm hành chính thú y"*).
+3. Chọn tab phù hợp: **Tiêu đề**, **Văn bản** hoặc **Điều khoản**.
+4. Nhấn **→** hoặc `Enter`.
+5. Xem danh sách kết quả và nhấn vào tiêu đề văn bản để đọc chi tiết.
+
+### Tìm kiếm nâng cao có lọc
+
+1. Nhập từ khóa (hoặc để trống để lấy tất cả).
+2. Nhấn **Tìm kiếm nâng cao** để mở bộ lọc.
+3. Chọn **Loại văn bản**, **Cơ quan ban hành**, **Tình trạng hiệu lực**, **Ngày ban hành**... theo nhu cầu.
+4. Nhấn tìm kiếm và quan sát số kết quả phù hợp.
+5. Điều chỉnh bộ lọc nếu cần, hoặc nhấn **Xóa dữ liệu** để bắt đầu lại.
+
+### Tải văn bản
+
+1. Tìm và xác định văn bản cần tải trong danh sách kết quả.
+2. Nhấn biểu tượng **⬇** (tải xuống) ở cuối dòng văn bản.
+3. File văn bản sẽ được tải về thiết bị của bạn.
+
+---
+
+## Câu hỏi thường gặp
+
+**Q: Sự khác biệt giữa tìm kiếm theo "Tiêu đề" và "Văn bản" là gì?**
+
+A: Tìm kiếm theo **Tiêu đề** chỉ so khớp từ khóa với tiêu đề văn bản, cho kết quả chính xác và nhanh hơn. Tìm kiếm theo **Văn bản** quét toàn bộ nội dung của văn bản, phù hợp khi bạn muốn tìm văn bản đề cập đến một chủ đề cụ thể.
+
+**Q: Badge "MỚI" có nghĩa là gì?**
+
+A: Badge **MỚI** (màu xanh lá) được gắn vào các văn bản được ban hành hoặc cập nhật gần đây, giúp người dùng nhanh chóng nhận biết văn bản mới nhất.
+
+**Q: Tôi có thể chia sẻ kết quả tìm kiếm với đồng nghiệp không?**
+
+A: Có. URL trên thanh địa chỉ trình duyệt tự động cập nhật theo các bộ lọc đang áp dụng. Bạn có thể sao chép và chia sẻ URL đó để người khác xem cùng kết quả tìm kiếm.
+
+**Q: Số lượng văn bản trong ngoặc ở sidebar phải có cập nhật theo bộ lọc không?**
+
+A: Số lượng trong sidebar **Tra cứu nhanh** phản ánh tổng số văn bản trong cơ sở dữ liệu theo từng danh mục, không thay đổi theo bộ lọc đang áp dụng ở khu vực tìm kiếm chính.
+

@@ -1,0 +1,142 @@
+---
+id: tro-ly-ai
+title: Trợ lý AI (C-AI Legal)
+sidebar_position: 1
+tags: [tro-ly-ai, chatbot, c-ai-legal, hoi-dap-phap-luat]
+---
+
+# Trợ lý AI — C-AI Legal
+
+> **C-AI Legal** là trợ lý AI pháp lý hàng đầu Việt Nam, cho phép bạn đặt câu hỏi bằng ngôn ngữ tự nhiên và nhận câu trả lời có căn cứ pháp lý chính xác, trích dẫn trực tiếp từ hệ thống văn bản pháp luật hiện hành.
+
+---
+
+## Truy cập tính năng
+
+Từ thanh điều hướng bên trái, nhấn vào biểu tượng **Trợ lý AI** 🤖 để mở giao diện C-AI Legal tại đường dẫn `/chatbot`.
+
+---
+
+<video controls width="100%">
+  <source src="/video/product-demo.mp4" type="video/mp4" />
+  Trình duyệt của bạn không hỗ trợ thẻ video.
+</video>
+
+## Giao diện tổng quan
+
+Giao diện Trợ lý AI gồm ba khu vực chính:
+
+| Khu vực | Vị trí | Chức năng |
+|---|---|---|
+| **Sidebar lịch sử** | Bên trái | Lưu và truy xuất các cuộc hội thoại cũ |
+| **Khung hội thoại** | Giữa màn hình | Hiển thị câu hỏi và câu trả lời |
+| **Ô nhập liệu** | Phía dưới | Nhập câu hỏi và cấu hình công cụ AI |
+
+---
+
+## Sidebar lịch sử hội thoại
+
+Mỗi cuộc hội thoại sau khi gửi câu hỏi đầu tiên sẽ tự động được lưu vào mục **LỊCH SỬ** ở sidebar trái, hiển thị tiêu đề tóm tắt và thời gian tạo.
+
+- Nhấn vào một mục lịch sử để mở lại hội thoại cũ.
+- Nhấn biểu tượng **⋮** bên cạnh mục lịch sử để đổi tên hoặc xóa cuộc hội thoại.
+- Nhấn nút **[◄]** (thu gọn) ở góc trên sidebar để ẩn/hiện khu vực lịch sử, mở rộng không gian xem.
+
+:::tip
+Nhấn **+ Chat mới** ở góc trên trái bất kỳ lúc nào để bắt đầu một cuộc hội thoại hoàn toàn mới mà không mất lịch sử cũ.
+:::
+
+---
+
+## Ô nhập liệu
+
+### Gõ câu hỏi
+
+Nhấn vào ô **"Nhập câu hỏi pháp lý..."** và nhập câu hỏi bằng tiếng Việt tự nhiên. Nhấn nút **➤** hoặc phím `Enter` để gửi.
+
+**Ví dụ câu hỏi:**
+Mức phạt vi phạm tốc độ xe máy là bao nhiêu?
+Hợp đồng lao động thử việc tối đa bao nhiêu tháng?
+Điều kiện thành lập công ty TNHH một thành viên?
+
+
+### Công cụ hỗ trợ (Tool Picker)
+
+Nhấn nút **+** bên trái ô nhập liệu để chọn nguồn dữ liệu và công cụ AI sẽ sử dụng khi trả lời. Có 5 tùy chọn:
+
+| Công cụ | Biểu tượng | Mô tả |
+|---|---|---|
+| **VBQPPL (Pháp luật)** | 🗄️ | Tra cứu trong cơ sở dữ liệu văn bản quy phạm pháp luật của CLegal *(mặc định, có dấu ✓)* |
+| **Tư duy** | 💡 | Kích hoạt chế độ lập luận sâu, phân tích logic pháp lý phức tạp |
+| **Tìm kiếm Google** | 🔍 | Kết hợp tìm kiếm web để bổ sung thông tin ngoài hệ thống |
+| **Nghiệp vụ** | ⚡ | Các tác vụ nghiệp vụ pháp lý chuyên biệt: Soạn thảo hợp đồng, Đánh giá tác động VB nội bộ, Soạn thảo văn bản hành chính *(nhấn ➤ để xem thêm)* |
+| **Kho tài liệu** | 🗂️ | Hỏi đáp dựa trên tài liệu nội bộ bạn đã tải lên Kho tài liệu *(nhấn ➤ để chọn file)* |
+
+:::note
+Bạn có thể kích hoạt nhiều công cụ cùng lúc. Các công cụ đang bật hiển thị dưới dạng **thẻ tag màu tím** ngay bên trên ô nhập liệu (ví dụ: `● VBQPPL ✕`). Nhấn **✕** để tắt công cụ đó.
+:::
+
+---
+
+## Luồng xử lý câu hỏi
+
+Sau khi gửi câu hỏi, hệ thống thực hiện tuần tự các bước và hiển thị trạng thái theo thời gian thực:
+
+1. **Đang thực hiện tìm kiếm...** — AI tra cứu điều khoản liên quan trong cơ sở dữ liệu pháp luật.
+2. **Đang chuẩn bị câu trả lời...** — AI tổng hợp và soạn thảo nội dung phản hồi.
+3. **Hiển thị câu trả lời** — Kết quả xuất hiện dần theo thời gian thực (streaming).
+
+---
+
+## Đọc hiểu câu trả lời
+
+Mỗi câu trả lời từ C-AI Legal bao gồm:
+
+- **Nội dung phân tích** — Giải thích rõ ràng, có cấu trúc, chia theo từng trường hợp cụ thể.
+- **Căn cứ pháp lý** — Liệt kê các văn bản pháp luật được trích dẫn, hiển thị dạng **liên kết màu xanh** có thể nhấn để xem văn bản gốc trên CLegal.
+- **Nút phản hồi** 👍 / 👎 — Đánh giá chất lượng câu trả lời để hệ thống cải thiện độ chính xác.
+
+Đầu phiên làm việc, **tiêu đề cuộc hội thoại** trên thanh tiêu đề và trong lịch sử sẽ tự động được đặt theo nội dung câu hỏi đầu tiên.
+
+---
+
+## Tính năng Nghiệp vụ
+
+Khi chọn công cụ **Nghiệp vụ**, C-AI Legal cung cấp các tác vụ pháp lý chuyên biệt:
+
+- **Soạn thảo hợp đồng** — Tạo dự thảo hợp đồng theo yêu cầu, tuân thủ quy định pháp luật hiện hành.
+- **Đánh giá tác động VB nội bộ** — Phân tích mức độ ảnh hưởng của văn bản pháp luật mới đến quy trình/quy định nội bộ của tổ chức.
+- **Soạn thảo văn bản hành chính** — Hỗ trợ soạn thảo công văn, tờ trình, báo cáo theo đúng thể thức hành chính nhà nước.
+
+Nhấn **Xem tất cả kỹ năng... ➤** trong menu để xem toàn bộ danh sách tác vụ nghiệp vụ có sẵn.
+
+---
+
+## Hỏi đáp với Kho tài liệu
+
+Khi chọn công cụ **Kho tài liệu**, hộp thoại **"Chọn tài liệu để hỏi đáp"** sẽ mở ra:
+
+1. Chọn tab **Cá nhân** để dùng tài liệu của bạn.
+2. Tìm kiếm tài liệu theo tên trong ô tìm kiếm, hoặc chọn trực tiếp từ danh sách.
+3. Nhấn **Xác nhận** để đính kèm tài liệu vào phiên hội thoại.
+4. Đặt câu hỏi liên quan đến nội dung tài liệu — AI sẽ trả lời dựa trên nội dung file đã chọn.
+
+:::info
+Tính năng này đặc biệt hữu ích khi bạn muốn hỏi về hợp đồng, nội quy nội bộ hoặc bất kỳ tài liệu riêng nào của tổ chức mà không cần sao chép thủ công nội dung vào câu hỏi.
+:::
+
+---
+
+## Câu hỏi thường gặp
+
+**Q: C-AI Legal có đảm bảo độ chính xác pháp lý không?**
+
+A: C-AI Legal tra cứu trực tiếp từ cơ sở dữ liệu văn bản pháp luật của CLegal và luôn kèm theo **căn cứ pháp lý cụ thể** dưới dạng liên kết. Bạn nên kiểm tra lại văn bản gốc trước khi áp dụng vào các quyết định pháp lý quan trọng.
+
+**Q: Lịch sử hội thoại có được lưu không?**
+
+A: Có. Mọi cuộc hội thoại đều được lưu tự động vào sidebar **LỊCH SỬ** và có thể truy xuất lại bất kỳ lúc nào trong phiên đăng nhập.
+
+**Q: Tôi có thể đặt câu hỏi về nhiều chủ đề cùng một cuộc hội thoại không?**
+
+A: Có, nhưng để có kết quả tốt nhất, bạn nên bắt đầu **Chat mới** cho mỗi chủ đề pháp lý riêng biệt, giúp AI tập trung ngữ cảnh và tránh nhầm lẫn giữa các vụ việc.
