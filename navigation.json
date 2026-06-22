@@ -1,0 +1,35 @@
+[
+  {
+    "label": "Docs",
+    "type": "tab",
+    "path": "docs",
+    "children": [
+      {
+        "label": "tss",
+        "type": "group",
+        "children": [
+          {
+            "label": "ssss",
+            "type": "folder",
+            "children": [
+              {
+                "type": "divider"
+              },
+              {
+                "label": "sssss",
+                "type": "page",
+                "path": "docs/tss/ssss/sssss.mdx"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "dddd",
+    "type": "tab",
+    "path": "dddd",
+    "children": []
+  }
+]
